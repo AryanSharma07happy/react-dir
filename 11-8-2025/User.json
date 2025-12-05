@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "first_name": "Alexia",
+    "last_name": "Befroy",
+    "email": "abefroy0@woothemes.com",
+    "gender": "Female"
+  },
+  {
+    "id": 3,
+    "first_name": "Gavrielle",
+    "last_name": "Thompson",
+    "email": "gthompson2@webs.com",
+    "gender": "Female"
+  },
+  {
+    "id": 4,
+    "first_name": "Cacilie",
+    "last_name": "Jermyn",
+    "email": "cjermyn3@addtoany.com",
+    "gender": "Female"
+  },
+  {
+    "id": 5,
+    "first_name": "Glory",
+    "last_name": "Mico",
+    "email": "gmico4@blog.com",
+    "gender": "Female"
+  },
+  {
+    "id": 6,
+    "first_name": "Onfre",
+    "last_name": "Swinburne",
+    "email": "oswinburne5@buzzfeed.com",
+    "gender": "Male"
+  },
+  {
+    "id": 7,
+    "first_name": "Julissa",
+    "last_name": "Maps",
+    "email": "jmaps6@hubpages.com",
+    "gender": "Female"
+  },
+  {
+    "id": 8,
+    "first_name": "Puff",
+    "last_name": "Minty",
+    "email": "pminty7@discuz.net",
+    "gender": "Male"
+  },
+  {
+    "id": 9,
+    "first_name": "Vidovic",
+    "last_name": "Rentelll",
+    "email": "vrentelll8@free.fr",
+    "gender": "Male"
+  },
+  {
+    "id": 10,
+    "first_name": "rohitSharma",
+    "last_name": "Kerley",
+    "email": "akerley9@webs.com",
+    "gender": "Male"
+  },
+  {
+    "id": 11,
+    "first_name": "Aryan",
+    "last_name": "Sharma",
+    "email": "aryansharma15284@gmail.com",
+    "gender": "male"
+  }
+]
